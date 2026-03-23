@@ -1,0 +1,27 @@
+application:
+  actions: actions
+  web: web-src
+  runtimeManifest:
+    packages:
+      singleactionpublish:
+        license: Apache-2.0
+        actions:
+          ping:
+            function: actions/ping/index.js
+            web: 'yes'
+            runtime: nodejs:22
+            annotations:
+              require-adobe-auth: false
+              final: true
+          preview-publish:
+            function: actions/preview-publish/index.js
+            web: 'yes'
+            runtime: nodejs:22
+            inputs:
+              LOG_LEVEL: debug
+              ADMIN_API_AUTH_HEADER: $ADMIN_API_AUTH_HEADER
+              ORCHESTRATOR_SECRET: $ORCHESTRATOR_SECRET
+            annotations:
+              require-adobe-auth: false
+              final: true
+              timeout: 300000

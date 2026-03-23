@@ -1,0 +1,1 @@
+{"mappings":"AAAA;;;;;;AAMA","sources":["web-src/src/index.css"],"sourcesContent":["body {\n  font-family: system-ui, sans-serif;\n  margin: 2rem;\n  line-height: 1.5;\n}\n\ncode {\n  font-size: 0.9em;\n}\n"],"names":[],"version":3,"file":"web-src.9359d01e.css.map","sourceRoot":"../../../"}
